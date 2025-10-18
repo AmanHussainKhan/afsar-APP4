@@ -1,0 +1,1 @@
+// middlewares/validateRequest.js placeholder
